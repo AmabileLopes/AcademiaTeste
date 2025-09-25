@@ -1,0 +1,11 @@
+C:\Users\Amabile\source\repos\AcademiaDoZe\AcademiaDoZe.Domain\bin\Debug\net9.0\AcademiaDoZe.Domain.deps.json
+C:\Users\Amabile\source\repos\AcademiaDoZe\AcademiaDoZe.Domain\bin\Debug\net9.0\AcademiaDoZe.Domain.dll
+C:\Users\Amabile\source\repos\AcademiaDoZe\AcademiaDoZe.Domain\bin\Debug\net9.0\AcademiaDoZe.Domain.pdb
+C:\Users\Amabile\source\repos\AcademiaDoZe\AcademiaDoZe.Domain\obj\Debug\net9.0\AcademiaDoZe.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Amabile\source\repos\AcademiaDoZe\AcademiaDoZe.Domain\obj\Debug\net9.0\AcademiaDoZe.Domain.AssemblyInfoInputs.cache
+C:\Users\Amabile\source\repos\AcademiaDoZe\AcademiaDoZe.Domain\obj\Debug\net9.0\AcademiaDoZe.Domain.AssemblyInfo.cs
+C:\Users\Amabile\source\repos\AcademiaDoZe\AcademiaDoZe.Domain\obj\Debug\net9.0\AcademiaDoZe.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Amabile\source\repos\AcademiaDoZe\AcademiaDoZe.Domain\obj\Debug\net9.0\AcademiaDoZe.Domain.dll
+C:\Users\Amabile\source\repos\AcademiaDoZe\AcademiaDoZe.Domain\obj\Debug\net9.0\refint\AcademiaDoZe.Domain.dll
+C:\Users\Amabile\source\repos\AcademiaDoZe\AcademiaDoZe.Domain\obj\Debug\net9.0\AcademiaDoZe.Domain.pdb
+C:\Users\Amabile\source\repos\AcademiaDoZe\AcademiaDoZe.Domain\obj\Debug\net9.0\ref\AcademiaDoZe.Domain.dll
